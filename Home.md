@@ -14,6 +14,6 @@ Welcome to the MRCspeedup wiki!
 [Sogou Machine Reading Comprehension Toolkit](https://github.com/sogou/SogouMRCToolkit)  
 [CMRC 2018](https://hfl-rc.github.io/cmrc2018/)   
 [Microsoft MRC](https://www.microsoft.com/en-us/research/project/machine-reading-comprehension/)   
-**[Investigating the Machine Reading Comprehension Problem with Deep Learning] (https://towardsdatascience.com/investigating-the-machine-reading-comprehension-problem-with-deep-learning-af850dbec4c0)**  
+**[Investigating the Machine Reading Comprehension Problem with Deep Learning](https://towardsdatascience.com/investigating-the-machine-reading-comprehension-problem-with-deep-learning-af850dbec4c0)**  
 [GloVe: Global Vectors for Word Representation](https://nlp.stanford.edu/projects/glove/)   
 
