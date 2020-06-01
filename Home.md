@@ -3,7 +3,7 @@ Welcome to the MRCspeedup wiki!
 
 ***
 
-2020.5.29  
+### 2020.5.29  
 
 **Introduction Article**  
 
@@ -16,4 +16,97 @@ Welcome to the MRCspeedup wiki!
 [Microsoft MRC](https://www.microsoft.com/en-us/research/project/machine-reading-comprehension/)   
 **[Investigating the Machine Reading Comprehension Problem with Deep Learning](https://towardsdatascience.com/investigating-the-machine-reading-comprehension-problem-with-deep-learning-af850dbec4c0)**  
 [GloVe: Global Vectors for Word Representation](https://nlp.stanford.edu/projects/glove/)   
+
+**一个格式转换的任务： 将已标注好的json文件转换为sentence文件+label文件**    
+
+源文件样式：  
+
+    "context": "我 们 藏 有 一 册 １ ９ ４ ５ 年 ６ 月 油 印 的 >《 北 京 文 物 保 存 保 管 状 态 之 调 查 报 告 》 ， 调 查 范 围 涉 及 故 宫 、 历 博 、 古 研 所 、 北 大 清 华 图 书 馆 、 北 >图 、 日 伪 资 料 库 等 二 十 几 家 ， 言 及 文 物 二 十 万 件 以 上 ， 洋 洋 三 万 余 言 ， 是 珍 贵 的 北 京 史 料 。",
+    "end_position": [
+      18,
+      41,
+      44,
+      56,
+      59,
+      61,
+      95
+    ],
+    "entity_label": "NS",
+    "impossible": false,
+    "qas_id": "3.1",
+    "query": "按照地理位置划分的国家,城市,乡镇,大洲",
+    "span_position": [
+      "17;18",
+      "40;41",
+      "43;44",
+      "50;56",
+      "58;59",
+      "61;61",
+      "94;95"
+    ],
+    "start_position": [
+      40,
+      43,
+      50,
+      58,
+      61,
+      94
+    ]
+    "context": "我 们 藏 有 一 册 １ ９ ４ ５ 年 ６ 月 油 印 的 >《 北 京 文 物 保 存 保 管 状 态 之 调 查 报 告 》 ， 调 查 范 围 涉 及 故 宫 、 历 博 、 古 研 所 、 北 大 清 华 图 书 馆 、 北 >图 、 日 伪 资 料 库 等 二 十 几 家 ， 言 及 文 物 二 十 万 件 以 上 ， 洋 洋 三 万 余 言 ， 是 珍 贵 的 北 京 史 料 。",
+    "end_position": [],
+    "entity_label": "NR",
+    "impossible": true,
+    "qas_id": "3.2",
+    "query": "人名和虚构的人物形象",
+    "span_position": [],
+    "start_position": []
+    "context": "我 们 藏 有 一 册 １ ９ ４ ５ 年 ６ 月 油 印 的 >《 北 京 文 物 保 存 保 管 状 态 之 调 查 报 告 》 ， 调 查 范 围 涉 及 故 宫 、 历 博 、 古 研 所 、 北 大 清 华 图 书 馆 、 北 >图 、 日 伪 资 料 库 等 二 十 几 家 ， 言 及 文 物 二 十 万 件 以 上 ， 洋 洋 三 万 余 言 ， 是 珍 贵 的 北 京 史 料 。",
+    "end_position": [
+      48
+    ],
+    "entity_label": "NT",
+    "impossible": false,
+    "qas_id": "3.3",
+    "query": "组织包括公司,政府党派,学校,新闻机构",
+    "span_position": [
+      "46;48"
+    ],
+    "start_position": [
+      46
+    ]
+   
+转换后样式：    
+
+    我 们 藏 有 一 册 １ ９ ４ ５ 年 ６ 月 油 印 的 《 北 京 文 物 保 存 保 管 状 态 之 调 查 报 告 》 ， 调 查 范 围 涉 及 故 宫 、 >历 博 、 古 研 所 、 北 大 清 华 图 书 馆 、 北 图 、 日 伪 资 料 库 等 二 十 几 家 ， 言 及 文 物 二 十 万 件 以 上 ， 洋 洋 三 >万 余 言 ， 是 珍 贵 的 北 京 史 料 。    
+    我 们 藏 有 一 册 １ ９ ４ ５ 年 ６ 月 油 印 的 《 北 京 文 物 保 存 保 管 状 态 之 调 查 报 告 》 ， 调 查 范 围 涉 及 故 宫 、 >历 博 、 古 研 所 、 北 大 清 华 图 书 馆 、 北 图 、 日 伪 资 料 库 等 二 十 几 家 ， 言 及 文 物 二 十 万 件 以 上 ， 洋 洋 三 >万 余 言 ， 是 珍 贵 的 北 京 史 料 。    
+    我 们 藏 有 一 册 １ ９ ４ ５ 年 ６ 月 油 印 的 《 北 京 文 物 保 存 保 管 状 态 之 调 查 报 告 》 ， 调 查 范 围 涉 及 故 宫 、 >历 博 、 古 研 所 、 北 大 清 华 图 书 馆 、 北 图 、 日 伪 资 料 库 等 二 十 几 家 ， 言 及 文 物 二 十 万 件 以 上 ， 洋 洋 三 >万 余 言 ， 是 珍 贵 的 北 京 史 料 。     
+    +    
+    O O O O O O O O O O O O O O O O O B-NS I-NS O O O O O O O O O O O O O O O O O O O O O B-NS I-NS O B-NS I-NS O O O O O B-NS I-NS I-NS I-NS I-NS I-NS I-NS O B-NS I-NS O B-NS O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B-NS I-NS O O O    
+    O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O    
+    O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B-NT I-NT I-NT O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O    
+  
+文件位置：/home/ymy/workspace/convert_json_to_text/zh_msra_sequence/    
+代码位置：/home/ymy/workspace/convert_json_to_text/convert.1.py
+Usage：./convert.1.py
+
+***
+
+### 2020.6.1    
+
+**格式转换2.0**  
+在之前的基础上，将多个相同句子的标注尽可能合为一个  
+
+源文件样式 ： 同上    
+
+转换后样式：    
+
+    我 们 藏 有 一 册 １ ９ ４ ５ 年 ６ 月 油 印 的 《 北 京 文 物 保 存 保 管 状 态 之 调 查 报 告 》 ， 调 查 范 围 涉 及 故 宫 、 历 博 、 古 研 所 、 北 大 清 华 图 书 馆 、 北 图 、 日 伪 资 料 库 等 二 十 几 家 ， 言 及 文 物 二 十 万 件 以 上 ， 洋 洋 三 万 余 言 ， 是 珍 贵 的 北 京 史 料 。    
+    +    
+    O O O O O O O O O O O O O O O O O B-NS I-NS O O O O O O O O O O O O O O O O O O O O O B-NS I-NS O B-NS I-NS O B-NT I-NT I-NT O B-NS I-NS I-NS I-NS I-NS I-NS I-NS O B-NS I-NS O B-NS O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B-NS I-NS O O O    
+
+文件位置：/home/ymy/workspace/convert_json_to_text/zh_msra_sequence/    
+代码位置：/home/ymy/workspace/convert_json_to_text/convert.py
+Usage：./convert.py
+
+
 
