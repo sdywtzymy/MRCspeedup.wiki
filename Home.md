@@ -108,7 +108,7 @@ Usage：./convert.1.py
 代码位置：/home/ymy/workspace/convert_json_to_text/convert.py
 Usage：./convert.py
 
-**Article (Mainly on Chinese MRC dataset)**    
+**Chinese MRC dataset**    
 
 [DuReader：百度大规模的中文机器阅读理解数据集](https://zhuanlan.zhihu.com/p/36415104)    
 [DuReader](https://ai.baidu.com/broad/subordinate?dataset=dureader)    
@@ -125,7 +125,7 @@ Usage：./convert.py
 [CMRC 2018](https://hfl-rc.github.io/cmrc2018/)    
 [CMRC 2018 Github](https://github.com/ymcui/cmrc2018)    
 
-[CMRC 2019](https://hfl-rc.github.io/cmrc2019/)
+[CMRC 2019](https://hfl-rc.github.io/cmrc2019/)    
 [CMRC 2019 Github](https://github.com/ymcui/cmrc2019)    
 
 
