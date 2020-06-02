@@ -16,7 +16,7 @@ Welcome to the MRCspeedup wiki!
 [某只参赛队伍的代码 Github](https://github.com/foamliu/Reading-Comprehension)    
 [冠军ppt](https://mp.weixin.qq.com/s/W0PhbE8149nD3Venmy33tw)    
 
-**Other Articles**
+**Other Articles**     
 [Abductive Natural Language Inference (aNLI)](https://leaderboard.allenai.org/)    
 [NLP领域的阅读理解模型实际上是语义匹配还是词之间的匹配？](https://www.zhihu.com/question/389751777/answer/1178537636)    
 [Assessing the Benchmarking Capacity ofMachine Reading Comprehension Datasets AAAI 2020](https://penzant.net/files/aaai20.pdf)   
