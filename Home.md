@@ -14,7 +14,8 @@ Welcome to the MRCspeedup wiki!
 [AI Challenger 2017 Github](https://github.com/AIChallenger/AI_Challenger_2017)    
 (不过目前还没搞清楚数据集在哪儿)     
 [某只参赛队伍的代码 Github](https://github.com/foamliu/Reading-Comprehension)    
-[冠军ppt](https://mp.weixin.qq.com/s/W0PhbE8149nD3Venmy33tw)    
+[情感颗粒赛道冠军ppt](https://mp.weixin.qq.com/s/W0PhbE8149nD3Venmy33tw)     
+因为目前官网完全无法访问，所以感觉想找参赛者的源代码会比较困难       
 
 **Other Articles**     
 [Abductive Natural Language Inference (aNLI)](https://leaderboard.allenai.org/)    
