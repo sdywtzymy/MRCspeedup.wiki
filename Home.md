@@ -8,8 +8,16 @@ Welcome to the MRCspeedup wiki!
 **观点型MRC Article**    
 [AI Challenger 2018 进行时](http://www.52nlp.cn/ai-challenger-2018-%e8%bf%9b%e8%a1%8c%e6%97%b6#more-10482)    
 [AI Challenger 2018 文本挖掘类竞赛相关解决方案及代码汇总](http://www.52nlp.cn/ai-challenger-2018-%e6%96%87%e6%9c%ac%e6%8c%96%e6%8e%98%e7%b1%bb%e7%ab%9e%e8%b5%9b%e7%9b%b8%e5%85%b3%e8%a7%a3%e5%86%b3%e6%96%b9%e6%a1%88%e5%8f%8a%e4%bb%a3%e7%a0%81%e6%b1%87%e6%80%bb#more-10998)    
-[Abductive Natural Language Inference (aNLI)](https://leaderboard.allenai.org/)    
+[Notice: AI challenger 似乎是个不错的比赛，但是官网https://challenger.ai/打不开]    
+[但它的Github仍可以访问]    
+[AI Challenger 2018 Github](https://github.com/AIChallenger/AI_Challenger_2018)   
+[AI Challenger 2017 Github](https://github.com/AIChallenger/AI_Challenger_2017)    
+(不过目前还没搞清楚数据集在哪儿)     
+[某只参赛队伍的代码 Github](https://github.com/foamliu/Reading-Comprehension)    
+[冠军ppt](https://mp.weixin.qq.com/s/W0PhbE8149nD3Venmy33tw)    
 
+**Other Articles**
+[Abductive Natural Language Inference (aNLI)](https://leaderboard.allenai.org/)    
 [NLP领域的阅读理解模型实际上是语义匹配还是词之间的匹配？](https://www.zhihu.com/question/389751777/answer/1178537636)    
 [Assessing the Benchmarking Capacity ofMachine Reading Comprehension Datasets AAAI 2020](https://penzant.net/files/aaai20.pdf)   
 [Dr.Saku主页](https://penzant.net/)   
