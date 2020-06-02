@@ -3,7 +3,11 @@ Welcome to the MRCspeedup wiki!
 
 ***
 
-### 2020.6.2
+### 2020.6.2    
+
+**观点型MRC Article**    
+
+
 
 ***
 
