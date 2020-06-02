@@ -3,6 +3,49 @@ Welcome to the MRCspeedup wiki!
 
 ***
 
+### 2020.6.2
+
+***
+
+### 2020.6.1    
+
+**格式转换2.0**  
+在之前的基础上，将多个相同句子的标注尽可能合为一个  
+
+源文件样式 ： 同上    
+
+转换后样式：    
+
+    我 们 藏 有 一 册 １ ９ ４ ５ 年 ６ 月 油 印 的 《 北 京 文 物 保 存 保 管 状 态 之 调 查 报 告 》 ， 调 查 范 围 涉 及 故 宫 、 历 博 、 古 研 所 、 北 大 清 华 图 书 馆 、 北 图 、 日 伪 资 料 库 等 二 十 几 家 ， 言 及 文 物 二 十 万 件 以 上 ， 洋 洋 三 万 余 言 ， 是 珍 贵 的 北 京 史 料 。    
+    +    
+    O O O O O O O O O O O O O O O O O B-NS I-NS O O O O O O O O O O O O O O O O O O O O O B-NS I-NS O B-NS I-NS O B-NT I-NT I-NT O B-NS I-NS I-NS I-NS I-NS I-NS I-NS O B-NS I-NS O B-NS O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B-NS I-NS O O O    
+
+文件位置：/home/ymy/workspace/convert_json_to_text/zh_msra_sequence/    
+代码位置：/home/ymy/workspace/convert_json_to_text/convert.py
+Usage：./convert.py
+
+**Chinese MRC dataset**    
+
+[DuReader：百度大规模的中文机器阅读理解数据集](https://zhuanlan.zhihu.com/p/36415104)    
+[DuReader](https://ai.baidu.com/broad/subordinate?dataset=dureader)    
+[DuReader Github](https://github.com/baidu/DuReader)    
+
+[DRCD: a Chinese Machine Reading Comprehension Dataset](https://arxiv.org/abs/1806.00920)    
+[DRCD Github](https://github.com/DRCKnowledgeTeam/DRCD)    
+
+[C3 Multiple-Choice Chinese Machine Reading Comprehension Dataset](https://dataset.org/c3/)    
+
+[CMRC 2017](https://hfl-rc.github.io/cmrc2017/)    
+[CMRC 2017 Github](https://github.com/ymcui/cmrc2017)
+
+[CMRC 2018](https://hfl-rc.github.io/cmrc2018/)    
+[CMRC 2018 Github](https://github.com/ymcui/cmrc2018)    
+
+[CMRC 2019](https://hfl-rc.github.io/cmrc2019/)    
+[CMRC 2019 Github](https://github.com/ymcui/cmrc2019)    
+
+***
+
 ### 2020.5.29  
 
 **Introduction Article**  
@@ -90,43 +133,3 @@ Welcome to the MRCspeedup wiki!
 Usage：./convert.1.py
 
 ***
-
-### 2020.6.1    
-
-**格式转换2.0**  
-在之前的基础上，将多个相同句子的标注尽可能合为一个  
-
-源文件样式 ： 同上    
-
-转换后样式：    
-
-    我 们 藏 有 一 册 １ ９ ４ ５ 年 ６ 月 油 印 的 《 北 京 文 物 保 存 保 管 状 态 之 调 查 报 告 》 ， 调 查 范 围 涉 及 故 宫 、 历 博 、 古 研 所 、 北 大 清 华 图 书 馆 、 北 图 、 日 伪 资 料 库 等 二 十 几 家 ， 言 及 文 物 二 十 万 件 以 上 ， 洋 洋 三 万 余 言 ， 是 珍 贵 的 北 京 史 料 。    
-    +    
-    O O O O O O O O O O O O O O O O O B-NS I-NS O O O O O O O O O O O O O O O O O O O O O B-NS I-NS O B-NS I-NS O B-NT I-NT I-NT O B-NS I-NS I-NS I-NS I-NS I-NS I-NS O B-NS I-NS O B-NS O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B-NS I-NS O O O    
-
-文件位置：/home/ymy/workspace/convert_json_to_text/zh_msra_sequence/    
-代码位置：/home/ymy/workspace/convert_json_to_text/convert.py
-Usage：./convert.py
-
-**Chinese MRC dataset**    
-
-[DuReader：百度大规模的中文机器阅读理解数据集](https://zhuanlan.zhihu.com/p/36415104)    
-[DuReader](https://ai.baidu.com/broad/subordinate?dataset=dureader)    
-[DuReader Github](https://github.com/baidu/DuReader)    
-
-[DRCD: a Chinese Machine Reading Comprehension Dataset](https://arxiv.org/abs/1806.00920)    
-[DRCD Github](https://github.com/DRCKnowledgeTeam/DRCD)    
-
-[C3 Multiple-Choice Chinese Machine Reading Comprehension Dataset](https://dataset.org/c3/)    
-
-[CMRC 2017](https://hfl-rc.github.io/cmrc2017/)    
-[CMRC 2017 Github](https://github.com/ymcui/cmrc2017)
-
-[CMRC 2018](https://hfl-rc.github.io/cmrc2018/)    
-[CMRC 2018 Github](https://github.com/ymcui/cmrc2018)    
-
-[CMRC 2019](https://hfl-rc.github.io/cmrc2019/)    
-[CMRC 2019 Github](https://github.com/ymcui/cmrc2019)    
-
-
-
