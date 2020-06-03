@@ -3,6 +3,7 @@ Welcome to the MRCspeedup wiki!
 ***
 
 ### Kaggle 部分可能有关联的数据集合集     
+(基本没有关于 观点型MRC的)    
 
 [Yet Another Chinese News Dataset](https://www.kaggle.com/ceshine/yet-another-chinese-news-dataset)     
 包含新闻的标题+内容+图片+url，包含简体中文和繁体中文      
@@ -44,8 +45,21 @@ The latest pre-trained BERT models, along with the latest code repo
 A corpus of more than 67,000 SMS messages in Singapore English & Mandarin    
 31,465 条中文短信     
 
-[]()
+### 部分模型
 
+[BERT](https://github.com/google-research/bert)      
+
+[Chinese BERT wwm](https://github.com/ymcui/Chinese-BERT-wwm)    
+
+[ERNIE Github](https://github.com/PaddlePaddle/ERNIE)  
+[ERNIE](https://www.paddlepaddle.org.cn/ernie)        
+
+[Du Reader](https://github.com/baidu/DuReader)     
+
+[PaddleMRC](https://github.com/PaddlePaddle/models/tree/release/1.7/PaddleNLP/machine_reading_comprehension)     
+
+
+ 
 ***
 
 ### 2020.6.2    
