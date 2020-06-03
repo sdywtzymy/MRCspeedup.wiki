@@ -2,21 +2,26 @@ Welcome to the MRCspeedup wiki!
 
 ***
 
+### 2020.6.3
+
+**AI Challenger 代码**    
+[AI Challenger 2018 阅读理解赛道代码分享](https://github.com/renjunxiang/oqmrc_2018)    
+
+
 ### 部分模型
 
 [BERT](https://github.com/google-research/bert)      
 
 [Chinese BERT wwm](https://github.com/ymcui/Chinese-BERT-wwm)    
+他们也提供了一个模型蒸馏
 
 [ERNIE Github](https://github.com/PaddlePaddle/ERNIE)  
 [ERNIE](https://www.paddlepaddle.org.cn/ernie)        
+[ERNIE 模型蒸馏](https://github.com/PaddlePaddle/ERNIE/blob/develop/distill/README.md)     
 
 [Du Reader](https://github.com/baidu/DuReader)     
 
-[PaddleMRC](https://github.com/PaddlePaddle/models/tree/release/1.7/PaddleNLP/machine_reading_comprehension)     
-
-**AI Challenger 似乎关闭了他们的全部网站和各个dataset**     
-https://github.com/AIChallenger/AI_Challenger_2017/issues/41    
+[PaddleMRC](https://github.com/PaddlePaddle/models/tree/release/1.7/PaddleNLP/machine_reading_comprehension)        
 
 ### Kaggle 部分可能有关联的数据集合集     
 (基本没有关于 观点型MRC的)    
