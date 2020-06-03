@@ -32,7 +32,19 @@ The latest pre-trained BERT models, along with the latest code repo
 看起来实际上是对微博机器人账户的统计     
 ～108k条收据
 
+[Dou ban Movie short comments (10377Movies)](https://www.kaggle.com/liujt14/dou-ban-movie-short-comments-10377movies)     
+包含电影名+评分+用户名+评论时间+用户评论，简体中文
+～10m条数据
 
+[WSDM - Fake News Classification](https://www.kaggle.com/wsdmcup/wsdm-fake-news-classification?select=train.csv)      
+包含新闻+辟谣+新闻英文翻译+新闻英文辟谣，简体中文     
+～70k新闻，140k条辟谣     
+
+[The National University of Singapore SMS Corpus](https://www.kaggle.com/rtatman/the-national-university-of-singapore-sms-corpus?select=smsCorpus_zh_2015.03.09.json)    
+A corpus of more than 67,000 SMS messages in Singapore English & Mandarin    
+31,465 条中文短信     
+
+[]()
 
 ***
 
