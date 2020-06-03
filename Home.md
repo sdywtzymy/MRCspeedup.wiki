@@ -1,5 +1,38 @@
 Welcome to the MRCspeedup wiki!
 
+***
+
+### Kaggle 部分可能有关联的数据集合集     
+
+[Yet Another Chinese News Dataset](https://www.kaggle.com/ceshine/yet-another-chinese-news-dataset)     
+包含新闻的标题+内容+图片+url，包含简体中文和繁体中文      
+～140k条信息     
+
+[新闻联播(Chinese official daily news)](https://www.kaggle.com/noxmoon/chinese-official-daily-news-since-2016)     
+包含新闻的时间+分类（国内/国际etc）+标题+内容，简体中文     
+～20k条信息    
+
+[Douban Movie Short Comments Dataset](https://www.kaggle.com/utmhikari/doubanmovieshortcomments)    
+包含电影名英文+电影片中文+评论时间+用户名+评分+评价+点赞数，简体中文     
+～1.963m条信息    
+
+[ChineseMedicalCollection](https://www.kaggle.com/naturebalance/chinesemedicalcollection?select=nameList.txt)      
+包含中文古典医药书籍名称（只有名字）     
+～700条信息     
+
+[Pre-trained BERT, including scripts](https://www.kaggle.com/supertaz/pretrained-bert-including-scripts)     
+The latest pre-trained BERT models, along with the latest code repo     
+(include BERT-Base, Chinese)          
+
+[Chinese Song Lyrics](https://www.kaggle.com/jyesawtellrickson/chinese-song-lyrics)     
+包含歌词+歌名+歌手+url，简体中文      
+~3k首歌曲     
+
+[Social Network Fake Account Dataset](https://www.kaggle.com/bitandatom/social-network-fake-account-dataset?select=readme.txt)         
+看起来实际上是对微博机器人账户的统计     
+～108k条收据
+
+
 
 ***
 
