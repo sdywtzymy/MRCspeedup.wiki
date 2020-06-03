@@ -13,7 +13,7 @@ Welcome to the MRCspeedup wiki!
 [BERT](https://github.com/google-research/bert)      
 
 [Chinese BERT wwm](https://github.com/ymcui/Chinese-BERT-wwm)    
-他们也提供了一个模型蒸馏
+[他们也提供了一个模型蒸馏](https://github.com/airaria/TextBrewer)
 
 [ERNIE Github](https://github.com/PaddlePaddle/ERNIE)  
 [ERNIE](https://www.paddlepaddle.org.cn/ernie)        
