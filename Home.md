@@ -2,6 +2,22 @@ Welcome to the MRCspeedup wiki!
 
 ***
 
+### 部分模型
+
+[BERT](https://github.com/google-research/bert)      
+
+[Chinese BERT wwm](https://github.com/ymcui/Chinese-BERT-wwm)    
+
+[ERNIE Github](https://github.com/PaddlePaddle/ERNIE)  
+[ERNIE](https://www.paddlepaddle.org.cn/ernie)        
+
+[Du Reader](https://github.com/baidu/DuReader)     
+
+[PaddleMRC](https://github.com/PaddlePaddle/models/tree/release/1.7/PaddleNLP/machine_reading_comprehension)     
+
+**AI Challenger 似乎关闭了他们的全部网站和各个dataset**     
+https://github.com/AIChallenger/AI_Challenger_2017/issues/41    
+
 ### Kaggle 部分可能有关联的数据集合集     
 (基本没有关于 观点型MRC的)    
 
@@ -44,20 +60,6 @@ The latest pre-trained BERT models, along with the latest code repo
 [The National University of Singapore SMS Corpus](https://www.kaggle.com/rtatman/the-national-university-of-singapore-sms-corpus?select=smsCorpus_zh_2015.03.09.json)    
 A corpus of more than 67,000 SMS messages in Singapore English & Mandarin    
 31,465 条中文短信     
-
-### 部分模型
-
-[BERT](https://github.com/google-research/bert)      
-
-[Chinese BERT wwm](https://github.com/ymcui/Chinese-BERT-wwm)    
-
-[ERNIE Github](https://github.com/PaddlePaddle/ERNIE)  
-[ERNIE](https://www.paddlepaddle.org.cn/ernie)        
-
-[Du Reader](https://github.com/baidu/DuReader)     
-
-[PaddleMRC](https://github.com/PaddlePaddle/models/tree/release/1.7/PaddleNLP/machine_reading_comprehension)     
-
 
  
 ***
