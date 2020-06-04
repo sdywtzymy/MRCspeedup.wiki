@@ -2,6 +2,12 @@ Welcome to the MRCspeedup wiki!
 
 ***
 
+### 2020.6.4
+
+[Bert+DRCD的一个例子](https://github.com/colinsongf/BERT_Chinese_MRC_drcd)     
+
+***
+
 ### 2020.6.3
 
 **AI Challenger 代码**    
