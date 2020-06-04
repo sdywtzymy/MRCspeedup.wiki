@@ -4,7 +4,10 @@ Welcome to the MRCspeedup wiki!
 
 ### 2020.6.4
 
-[Bert+DRCD的一个例子](https://github.com/colinsongf/BERT_Chinese_MRC_drcd)     
+[Bert+DRCD的一个例子](https://github.com/colinsongf/BERT_Chinese_MRC_drcd) 
+
+做ppt准备周六的汇报
+    
 
 ***
 
