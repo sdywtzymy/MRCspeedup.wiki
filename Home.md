@@ -5,9 +5,13 @@ Welcome to the MRCspeedup wiki!
 ### 2020.6.5
 
 **Bert Tutorial**
+
 [BERT for dummies — Step by Step Tutorial](https://towardsdatascience.com/bert-for-dummies-step-by-step-tutorial-fb90890ffe03)     
+
 [BERT Explained: A Complete Guide with Theory and Tutorial](https://towardsml.com/2019/09/17/bert-explained-a-complete-guide-with-theory-and-tutorial/)     
+
 [A Visual Guide to Using BERT for the First Time](http://jalammar.github.io/a-visual-guide-to-using-bert-for-the-first-time/)     
+
 [BERT Document Classification Tutorial with Code](https://www.youtube.com/watch?v=_eSGWNqKeeY)      
 
 
