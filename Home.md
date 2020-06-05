@@ -14,11 +14,11 @@ Welcome to the MRCspeedup wiki!
 
 [BERT Document Classification Tutorial with Code](https://www.youtube.com/watch?v=_eSGWNqKeeY)      
 
-A good BERT tutorial:
+**A GOOD BERT tutorial:**
 
 <https://www.youtube.com/channel/UCoRX98PLOsaN8PtekB9kWrw>
 
-Jay Lammar's Blog
+**Jay Lammar's Blog**
 
 <http://jalammar.github.io/>
 
