@@ -22,6 +22,10 @@ Welcome to the MRCspeedup wiki!
 
 <http://jalammar.github.io/>
 
+**Sequence Model**
+
+<https://www.coursera.org/learn/nlp-sequence-models?#syllabus>
+
 ***
 
 ### 2020.6.4
