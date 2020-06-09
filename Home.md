@@ -2,6 +2,14 @@ Welcome to the MRCspeedup wiki!
 
 ***
 
+### 2020.6.7 && 2020.6.8
+
+BERT的基本思路总结
+
+
+
+***
+
 ### 2020.6.5
 
 **Bert Tutorial**
