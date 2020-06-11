@@ -10,6 +10,8 @@ BERT的基本思路总结
 
 [干货 | BERT fine-tune 终极实践教程](https://www.infoq.cn/article/eu8*Iv4rmQwexoH7skEH)
 
+[](https://github.com/brightmart/sentiment_analysis_fine_grain/blob/master/run_classifier_multi_labels_bert.py)
+
 
 ***
 
