@@ -12,6 +12,8 @@ BERT的基本思路总结
 
 [](https://github.com/brightmart/sentiment_analysis_fine_grain/blob/master/run_classifier_multi_labels_bert.py)
 
+[](https://github.com/google-research/bert/issues/95)
+
 
 ***
 
