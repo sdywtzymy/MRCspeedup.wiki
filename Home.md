@@ -14,6 +14,14 @@ BERT的基本思路总结
 
 [](https://github.com/google-research/bert/issues/95)
 
+[AI Challenger 2018 观点型问题阅读理解 复赛第8名 解决方案](https://github.com/yuhaitao1994/AIchallenger2018_MachineReadingComprehension)
+
+[Rank2 solution (no-BERT) for 2019 Language and Intelligence Challenge - DuReader2.0 Machine Reading Comprehension.lic2019-dureader2.0-rank2](https://github.com/SunnyMarkLiu/lic2019-dureader2.0-rank2)
+
+[codes for ai challenger 2018 machine reading comprehension ](https://github.com/antdlx/aic18_rc)
+
+
+
 
 ***
 
