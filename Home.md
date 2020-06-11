@@ -6,6 +6,9 @@ Welcome to the MRCspeedup wiki!
 
 BERT的基本思路总结
 
+[BERT系列（三）-- BERT在阅读理解与问答上应用](https://cloud.tencent.com/developer/article/1465005)
+
+[干货 | BERT fine-tune 终极实践教程](https://www.infoq.cn/article/eu8*Iv4rmQwexoH7skEH)
 
 
 ***
