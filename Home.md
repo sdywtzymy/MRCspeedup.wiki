@@ -22,11 +22,11 @@ BERT的基本思路总结
 
 [codes for ai challenger 2018 machine reading comprehension ](https://github.com/antdlx/aic18_rc)
 
-[](https://huggingface.co/transformers/pretrained_models.html)
+[transformers pretrained model](https://huggingface.co/transformers/pretrained_models.html)
 
 [PyTorch Pretrained BERT: The Big & Extending Repository of pretrained Transformers](https://pypi.org/project/pytorch-pretrained-bert/)
 
-[](https://huggingface.co/transformers/model_doc/bert.html?highlight=bertforquestionanswering#transformers.BertForQuestionAnswering)
+[transformers BERT](https://huggingface.co/transformers/model_doc/bert.html?highlight=bertforquestionanswering#transformers.BertForQuestionAnswering)
 
 
 
