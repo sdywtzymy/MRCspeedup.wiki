@@ -1,8 +1,10 @@
 Welcome to the MRCspeedup wiki!
 
+
+
 ***
 
-### 2020.6.7 && 2020.6.8
+### 2020.6.7 - 2020.6.12
 
 BERT的基本思路总结
 
@@ -19,6 +21,13 @@ BERT的基本思路总结
 [Rank2 solution (no-BERT) for 2019 Language and Intelligence Challenge - DuReader2.0 Machine Reading Comprehension.lic2019-dureader2.0-rank2](https://github.com/SunnyMarkLiu/lic2019-dureader2.0-rank2)
 
 [codes for ai challenger 2018 machine reading comprehension ](https://github.com/antdlx/aic18_rc)
+
+[](https://huggingface.co/transformers/pretrained_models.html)
+
+[PyTorch Pretrained BERT: The Big & Extending Repository of pretrained Transformers](https://pypi.org/project/pytorch-pretrained-bert/)
+
+[](https://huggingface.co/transformers/model_doc/bert.html?highlight=bertforquestionanswering#transformers.BertForQuestionAnswering)
+
 
 
 
