@@ -11,14 +11,18 @@ Welcome to the MRCspeedup wiki!
 
 [codes](https://github.com/google-research/bert/blob/ffbda2a1aafe530525212d13194cc84d92ed0313/run_classifier.py#L433)
 
+
 [What is warmup in training process](https://datascience.stackexchange.com/questions/55991/in-the-context-of-deep-learning-what-is-training-warmup-steps)
 
 [What is warmup 2 (better)](https://stackoverflow.com/questions/55933867/what-does-learning-rate-warm-up-mean)
 
+[WSC Wiki](https://zh.wikipedia.org/wiki/%E5%A8%81%E8%AF%BA%E6%A0%BC%E6%8B%89%E5%BE%B7%E6%A8%A1%E5%BC%8F%E6%8C%91%E6%88%98)
+
+[https://arxiv.org/abs/1905.06290](https://arxiv.org/abs/1905.06290)
+
+[What are input_ids, attention_masks, token_type_ids, position_ids and their usages in Transformer](https://huggingface.co/transformers/glossary.html#attention-mask)
 
 
-
-[](https://huggingface.co/transformers/glossary.html#attention-mask)
 
 ***
 
