@@ -1,6 +1,6 @@
 Welcome to the MRCspeedup wiki!
 
-
+[](https://huggingface.co/transformers/glossary.html#attention-mask)
 
 ***
 
