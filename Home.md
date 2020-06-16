@@ -1,5 +1,18 @@
 Welcome to the MRCspeedup wiki!
 
+在Bert中使用多个SEP有效么？    
+目前是**无效**的
+
+[CLS]***[SEP]***[SEP]****[SEP]
+[issue1](https://github.com/huggingface/transformers/issues/65)
+
+[issue2](https://github.com/google-research/bert/issues/489)
+
+[codes](https://github.com/google-research/bert/blob/ffbda2a1aafe530525212d13194cc84d92ed0313/run_classifier.py#L433)
+
+
+
+
 [](https://huggingface.co/transformers/glossary.html#attention-mask)
 
 ***
