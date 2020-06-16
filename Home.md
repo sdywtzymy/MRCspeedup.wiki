@@ -3,12 +3,9 @@ Welcome to the MRCspeedup wiki!
 在Bert中使用多个SEP有效么？    
 > 目前是**无效**的
 
-> [CLS]  [SEP]  [SEP]  [SEP]
-
-> [issue1](https://github.com/huggingface/transformers/issues/65)
-
-> [issue2](https://github.com/google-research/bert/issues/489)
-
+> [CLS]  [SEP]  [SEP]  [SEP]    
+> [issue1](https://github.com/huggingface/transformers/issues/65)   
+> [issue2](https://github.com/google-research/bert/issues/489)   
 > [codes](https://github.com/google-research/bert/blob/ffbda2a1aafe530525212d13194cc84d92ed0313/run_classifier.py#L433)
 
 [What is warmup in training process](https://datascience.stackexchange.com/questions/55991/in-the-context-of-deep-learning-what-is-training-warmup-steps)
@@ -21,7 +18,16 @@ Welcome to the MRCspeedup wiki!
 
 [What are input_ids, attention_masks, token_type_ids, position_ids and their usages in Transformer](https://huggingface.co/transformers/glossary.html#attention-mask)
 
+[NLP常见任务](https://www.cnblogs.com/databingo/p/10182663.html)
 
+Several great Transformer tutorials:
+> [1 colab](https://colab.research.google.com/drive/1pTuQhug6Dhl9XalKB0zUGf4FIdYFlpcX#scrollTo=GLs72DuMODJO)
+
+> [2 webpage](https://towardsdatascience.com/bert-for-dummies-step-by-step-tutorial-fb90890ffe03)
+
+> [3 colab](https://colab.research.google.com/drive/1uSlWtJdZmLrI3FCNIlUHFxwAJiSu2J0-#scrollTo=9wpCLgVCkki5)
+
+> [4 Transformer BERT](https://huggingface.co/transformers/model_doc/bert.html#bertformultiplechoice)
 
 ***
 
