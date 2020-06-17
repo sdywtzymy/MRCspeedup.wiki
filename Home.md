@@ -20,6 +20,14 @@ Welcome to the MRCspeedup wiki!
 
 [SWAG NLP Dataset Kaggle](https://www.kaggle.com/jeromeblanchet/swag-nlp-dataset?select=train.csv)
 
+解决BUG：RuntimeError: shape '[-1, 512]' is invalid for input of size 8
+
+> labels 和 使用的Bert模型不匹配
+
+解决BUG： Cuda run out of memory
+
+> 使用 model = torch.nn.DataParallel(model) 以及较小的batch_size
+
 ***
 
 ### 2020.6.16
