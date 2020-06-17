@@ -1,5 +1,10 @@
 Welcome to the MRCspeedup wiki!
 
+***
+
+### 2020.6.17
+
+**[PyTorch Out of memory!](https://pytorch.org/docs/stable/notes/faq.html)**
 
 ***
 
