@@ -16,6 +16,10 @@ Welcome to the MRCspeedup wiki!
 
 [Bert Config](https://huggingface.co/transformers/model_doc/bert.html?highlight=bertforquestionanswering#transformers.BertConfig)
 
+[SWAG: A Large-Scale Adversarial Dataset for Grounded Commonsense Inference](https://arxiv.org/pdf/1808.05326.pdf)
+
+[SWAG NLP Dataset Kaggle](https://www.kaggle.com/jeromeblanchet/swag-nlp-dataset?select=train.csv)
+
 ***
 
 ### 2020.6.16
