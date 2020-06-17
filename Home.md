@@ -39,6 +39,8 @@ Several great Transformer tutorials:
 
 > [4 Transformer BERT](https://huggingface.co/transformers/model_doc/bert.html#bertformultiplechoice)
 
+> [a Chinese version of tutorial](https://www.cnblogs.com/dogecheng/p/11911909.html)
+
 ***
 
 ### 2020.6.7 - 2020.6.12
