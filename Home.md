@@ -8,6 +8,9 @@ Welcome to the MRCspeedup wiki!
 
 [Transformer learning warmup](https://huggingface.co/transformers/main_classes/optimizer_schedules.html?highlight=get_linear_schedule_with_warmup#transformers.get_linear_schedule_with_warmup)
 
+[What does learning warm up mean](https://stackoverflow.com/questions/55933867/what-does-learning-rate-warm-up-mean)
+
+[How to compute precision, recall, accuracy and f1-score for the multiclass case with scikit learn?](https://stackoverflow.com/questions/31421413/how-to-compute-precision-recall-accuracy-and-f1-score-for-the-multiclass-case)
 
 
 ***
