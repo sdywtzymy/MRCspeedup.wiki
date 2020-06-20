@@ -1,5 +1,9 @@
 Welcome to the MRCspeedup wiki!
 
+### 2020.6.20
+
+[和nn.DataParallel说再见](https://zhuanlan.zhihu.com/p/95700549)
+
 ***
 
 ### 2020.6.18
