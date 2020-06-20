@@ -4,6 +4,9 @@ Welcome to the MRCspeedup wiki!
 
 [和nn.DataParallel说再见](https://zhuanlan.zhihu.com/p/95700549)
 
+[Pytorch中多GPU训练指北
+前言](https://www.cnblogs.com/jfdwd/p/11196439.html)
+
 ***
 
 ### 2020.6.18
